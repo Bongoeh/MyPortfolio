@@ -1,0 +1,16 @@
+# For Node.js
+node_modules/
+.env
+.DS_Store
+
+# For Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# General
+*.log
+.vscode/
+dist/
+build/kghjmujk
